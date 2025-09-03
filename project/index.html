@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Muhammad Ahmed Khan - Aspiring Computer Scientist</title>
     <meta name="description" content="Muhammad Ahmed Khan - Computer Science student, problem solver, and project builder from Karachi, Pakistan">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,6 +22,10 @@
             color: #333;
             background: #0a0a0a;
             overflow-x: hidden;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
         }
 
         .container {
@@ -214,6 +218,8 @@
             font-weight: 700;
             margin-bottom: 1rem;
             line-height: 1.2;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
         }
 
         .highlight {
@@ -230,6 +236,9 @@
             font-weight: 400;
             display: block;
             margin-top: 0.5rem;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            hyphens: auto;
         }
 
         .hero-description {
@@ -237,6 +246,9 @@
             color: #aaa;
             margin-bottom: 2rem;
             line-height: 1.7;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            hyphens: auto;
         }
 
         .accent {
@@ -780,15 +792,36 @@
                 grid-template-columns: 1fr;
                 text-align: center;
                 gap: 2rem;
+                padding: 0 1rem;
             }
 
             .hero-title {
                 font-size: 2.5rem;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+                hyphens: auto;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+                hyphens: auto;
+            }
+
+            .hero-description {
+                font-size: 1rem;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+                hyphens: auto;
+                text-align: left;
+                padding: 0 0.5rem;
             }
 
             .hero-buttons {
                 flex-direction: column;
                 align-items: center;
+                gap: 1rem;
             }
 
             .about-content {
@@ -838,19 +871,42 @@
 
         @media (max-width: 480px) {
             .hero-title {
-                font-size: 2rem;
+                font-size: 1.8rem;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+                hyphens: auto;
+            }
+
+            .subtitle {
+                font-size: 0.9rem;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+                hyphens: auto;
+            }
+
+            .hero-description {
+                font-size: 0.9rem;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+                hyphens: auto;
+                text-align: left;
+                padding: 0 0.3rem;
             }
 
             .section-title {
-                font-size: 2rem;
+                font-size: 1.8rem;
             }
 
             .container {
-                padding: 0 15px;
+                padding: 0 10px;
             }
 
             .hero {
-                padding: 60px 15px 0;
+                padding: 60px 10px 0;
+            }
+
+            .hero-content {
+                padding: 0 0.5rem;
             }
 
             .hero-buttons {
@@ -858,8 +914,10 @@
             }
 
             .btn {
-                padding: 10px 25px;
+                padding: 10px 20px;
                 font-size: 0.9rem;
+                width: 100%;
+                max-width: 280px;
             }
 
             .social-links {
@@ -888,7 +946,7 @@
             }
 
             .nav-container {
-                padding: 0 15px;
+                padding: 0 10px;
             }
 
             .code-content {
